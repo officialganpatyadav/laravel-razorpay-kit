@@ -32,42 +32,27 @@ This is `<x-razorpay-button>`. The amount comes from the server.
 
 With the simulator on, you choose what the "customer" does. The page behind is locked, so a double click cannot start two payments.
 
-![Simulated Checkout](images/03-checkout.png)
-
 ### 5. Try a failed payment
 
 Press **Payment fails**. The customer can try again right there.
 
-![A failed attempt](images/04-failed-in-checkout.png)
-
 Press **Close without paying**. The shop shows why it failed and offers the button again.
-
-![The failure on the shop page](images/05-failed-page.png)
 
 ### 6. Pay
 
 Press the button, then **Payment succeeds**. The seat was booked by the `ConfirmOrder` listener.
 
-![Success page](images/06-success.png)
-
 ### 7. A slow bank
 
 Make another order and press **Payment stays pending**. The customer is told to wait, not to pay again. After about 10 seconds the page changes to "Your seat is booked".
-
-![Payment in progress](images/12-in-progress.png)
 
 ### 8. Refund
 
 Open **All orders** and press **Refund**. For a part refund, type the rupees first.
 
-![Orders before the refund](images/07-orders.png)
-![Orders after the refund](images/08-refunded.png)
-
 ### 9. Receipt with GST
 
 Open a paid order and press **Receipt**. It shows the GST in the price and every refund. The GST details are made up; they are in `config/razorpay.php`.
-
-![Receipt](images/13-receipt.png)
 
 ### On a phone
 

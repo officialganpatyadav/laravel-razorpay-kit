@@ -23,8 +23,6 @@ RAZORPAY_ADDRESS="12 Potter Lane, Pune 411001"
 $payment->receiptUrl(); // signed link: payment, GST and refunds
 ```
 
-![Receipt](images/13-receipt.png)
-
 Different rate, or a business customer? Pass it with the payment:
 
 ```php
