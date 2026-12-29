@@ -2,6 +2,11 @@
 
 Take Razorpay payments in Laravel with one Blade tag. No API keys needed to try it.
 
+```bash
+composer require officialganpatyadav/laravel-razorpay-kit
+php artisan razorpay:install
+```
+
 ```blade
 <x-razorpay-button :payment="$payment" />
 ```

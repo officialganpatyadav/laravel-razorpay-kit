@@ -77,7 +77,7 @@ class InstallCommand extends Command
         if (str_contains($css, 'razorpay-kit') || ! preg_match('/@import\s+[\'"]tailwindcss[\'"][^;]*;/', $css, $import)) {
             return;
         }
-        $source = "@source '../../vendor/razorpay-kit/laravel/resources/views';";
+        $source = "@source '../../vendor/officialganpatyadav/laravel-razorpay-kit/resources/views';";
         file_put_contents($path, str_replace($import[0], $import[0]."\n\n".$source, $css));
         $this->components->info('Added the button styles to resources/css/app.css. Run npm run build.');
     }

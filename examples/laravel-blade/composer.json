@@ -1,14 +1,14 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "razorpay-kit/laravel-blade-example",
+    "name": "officialganpatyadav/laravel-razorpay-kit-example",
     "type": "project",
-    "description": "Example shop for razorpay-kit/laravel with Blade and Tailwind CSS",
+    "description": "Example shop for officialganpatyadav/laravel-razorpay-kit with Blade and Tailwind CSS",
     "license": "MIT",
     "require": {
         "php": "^8.2",
         "laravel/framework": "^12.0 || ^13.0",
         "laravel/tinker": "^2.10.1 || ^3.0",
-        "razorpay-kit/laravel": "^0.1"
+        "officialganpatyadav/laravel-razorpay-kit": "^0.1"
     },
     "autoload": {
         "psr-4": {
@@ -73,7 +73,7 @@
             "options": {
                 "symlink": true,
                 "versions": {
-                    "razorpay-kit/laravel": "0.1.0"
+                    "officialganpatyadav/laravel-razorpay-kit": "0.1.0"
                 }
             }
         }

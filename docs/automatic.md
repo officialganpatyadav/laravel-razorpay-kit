@@ -5,7 +5,7 @@ One command does the setup. You add three small pieces of code.
 ## 1. Install
 
 ```bash
-composer require razorpay-kit/laravel
+composer require officialganpatyadav/laravel-razorpay-kit
 php artisan razorpay:install
 npm run build
 ```

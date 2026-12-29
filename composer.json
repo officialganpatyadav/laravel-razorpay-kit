@@ -1,8 +1,10 @@
 {
-    "name": "razorpay-kit/laravel",
+    "name": "officialganpatyadav/laravel-razorpay-kit",
     "description": "Razorpay payments for Laravel: a ready Blade button, safe webhooks, refunds, reconciliation and a simulator that works without API keys.",
     "type": "library",
     "license": "MIT",
+    "authors": [{ "name": "Ganpat Yadav", "homepage": "https://github.com/officialganpatyadav" }],
+    "support": { "issues": "https://github.com/officialganpatyadav/laravel-razorpay-kit/issues" },
     "keywords": ["laravel", "razorpay", "payments", "upi", "webhooks", "blade", "tailwindcss", "checkout"],
     "require": {
         "php": "^8.2",

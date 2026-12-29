@@ -5,7 +5,7 @@ The same setup as [automatic](automatic.md), without the install command. Use it
 ## 1. Install and publish
 
 ```bash
-composer require razorpay-kit/laravel
+composer require officialganpatyadav/laravel-razorpay-kit
 php artisan vendor:publish --tag=razorpay-config
 php artisan vendor:publish --tag=razorpay-migrations
 php artisan migrate
@@ -27,7 +27,7 @@ No keys yet? Leave them empty and set `RAZORPAY_SIMULATE=true`.
 Below `@import 'tailwindcss';`:
 
 ```css
-@source '../../vendor/razorpay-kit/laravel/resources/views';
+@source '../../vendor/officialganpatyadav/laravel-razorpay-kit/resources/views';
 ```
 
 Then run `npm run build`.
