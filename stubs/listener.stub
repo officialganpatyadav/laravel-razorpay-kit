@@ -1,0 +1,33 @@
+<?php
+
+namespace {{ namespace }}Listeners;
+
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Log;
+use RazorpayKit\Events\PaymentPaid;
+
+/**
+ * Runs once for every successful payment, whether the browser, a webhook or
+ * razorpay:reconcile reported it. Laravel finds this class by itself.
+ */
+class HandlePaymentPaid
+{
+    public function handle(PaymentPaid $event): void
+    {
+        $payment = $event->payment;
+        $order = $payment->payable; // The model you called payWithRazorpay() on.
+
+        // 1. Mark your order as confirmed here.
+
+        // 2. Invoice link, if you passed invoice: true to payWithRazorpay():
+        //
+        //    DB::afterCommit(fn () => rescue(fn () => Log::info('Invoice: '.$payment->invoiceUrl())));
+
+        //    $payment->receiptUrl() is a page with the payment, GST and refunds.
+
+        // 3. YOUR NOTIFICATION CODE GOES HERE: email, SMS, WhatsApp and so on.
+        //    Queue it with afterCommit(), so a mail problem cannot undo the payment:
+        //
+        //    $order->user->notify((new OrderPaid($order))->afterCommit());
+    }
+}

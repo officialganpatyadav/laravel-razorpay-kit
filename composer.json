@@ -1,0 +1,25 @@
+{
+    "name": "razorpay-kit/laravel",
+    "description": "Razorpay payments for Laravel: a ready Blade button, safe webhooks, refunds, reconciliation and a simulator that works without API keys.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "razorpay", "payments", "upi", "webhooks", "blade", "tailwindcss", "checkout"],
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "phpunit/phpunit": "^11.5 || ^12.0"
+    },
+    "autoload": { "psr-4": { "RazorpayKit\\": "src/" } },
+    "autoload-dev": { "psr-4": { "RazorpayKit\\Tests\\": "tests/" } },
+    "extra": {
+        "laravel": {
+            "providers": ["RazorpayKit\\RazorpayServiceProvider"],
+            "aliases": { "Razorpay": "RazorpayKit\\Facades\\Razorpay" }
+        }
+    },
+    "scripts": { "test": "phpunit" },
+    "minimum-stability": "stable"
+}

@@ -1,0 +1,21 @@
+<?php
+
+namespace {{ namespace }}Listeners;
+
+use RazorpayKit\Events\PaymentRefunded;
+
+/** Runs for every full or part refund, made in your app or in the Razorpay Dashboard. */
+class HandlePaymentRefunded
+{
+    public function handle(PaymentRefunded $event): void
+    {
+        $payment = $event->payment;
+        $order = $payment->payable; // The model you called payWithRazorpay() on.
+
+        // YOUR REFUND NOTIFICATION CODE GOES HERE: email, SMS, WhatsApp and so on.
+        // $payment->amount_refunded is the total so far, in paise.
+        // $payment->receiptUrl() is a page with the payment, GST and refunds.
+        //
+        // $order->user->notify((new OrderRefunded($order))->afterCommit());
+    }
+}

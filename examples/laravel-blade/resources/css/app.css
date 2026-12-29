@@ -1,0 +1,4 @@
+@import 'tailwindcss';
+
+/* Lets Tailwind see the classes used by <x-razorpay-button>. */
+@source '../../vendor/razorpay-kit/laravel/resources/views';

@@ -1,0 +1,26 @@
+# Dependencies and build files
+/vendor
+node_modules
+composer.lock
+.phpunit.cache
+.phpunit.result.cache
+
+# Secrets and local data
+.env
+.env.*
+!.env.example
+/auth.json
+*.log
+*.sqlite
+*.sqlite-journal
+
+# Local tools and notes
+.tools
+CONTEXT.md
+*.zip
+
+# Editors and systems
+.idea
+.vscode
+.DS_Store
+Thumbs.db
